@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(\"C:\\\\Users\\\\zhang\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python39\\\\python.exe\" \"f:/400_应用技术/101_游戏/自动看广告/auto_clicker.py\":*)",
+      "Bash(timeout:*)",
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Bash(pip uninstall:*)"
+    ]
+  }
+}
